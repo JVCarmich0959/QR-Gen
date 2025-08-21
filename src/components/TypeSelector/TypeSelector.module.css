@@ -1,0 +1,43 @@
+.container {
+  margin-bottom: 24px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+  gap: 8px;
+  padding: 4px;
+  background: #111;
+  border-radius: 12px;
+}
+
+.button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 12px 8px;
+  background: transparent;
+  color: #888;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.button:hover {
+  background: #222;
+  color: #ccc;
+}
+
+.button.selected {
+  background: #333;
+  color: #fff;
+}
+
+.button.selected:hover {
+  background: #333;
+  color: #fff;
+}

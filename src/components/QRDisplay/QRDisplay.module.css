@@ -1,0 +1,78 @@
+.container {
+  background: #111;
+  border-radius: 16px;
+  padding: 24px;
+  text-align: center;
+  animation: fadeIn 0.3s ease-out;
+  margin-bottom: 24px;
+}
+
+.qrWrapper {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.qrImage {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.loading {
+  padding: 40px;
+  color: #888;
+  font-size: 16px;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.downloadBtn {
+  background: linear-gradient(135deg, #333, #555);
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: transform 0.2s ease;
+}
+
+.downloadBtn:hover {
+  transform: translateY(-1px);
+}
+
+.copyBtn {
+  background: #333;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+}
+
+.copyBtn:hover {
+  background: #444;
+  transform: translateY(-1px);
+}
+
+.copyBtn.copied {
+  background: #059669;
+}
